@@ -156,6 +156,7 @@ Projeto com T-SQL e scripts operacionais para **observabilidade de instâncias S
 
 | Projeto | Descrição |
 |---|---|
+| **[mssql-performance-hardening](https://github.com/robsonsestrem/mssql-performance-hardening)** | Projeto voltado para blindar e estabilizar performance em ambientes SQL Server com Linux. |
 | **[pdv-country-party-frontend](https://github.com/robsonsestrem/pdv-country-party-frontend)** | Interface em desenvolvimento para um sistema voltado a **eventos escolares**, com foco em usabilidade e fluxo operacional. |
 | **[pdv-country-party](https://github.com/robsonsestrem/pdv-country-party)** | Projeto em evolução para gerenciamento de eventos escolares, contemplando regras de negócio e estrutura do sistema. |
 
